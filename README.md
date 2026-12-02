@@ -143,4 +143,6 @@ Contributions are welcome!
 
 - [Thinklab-SJTU/Awesome-LLM4AD](https://github.com/Thinklab-SJTU/Awesome-LLM4AD)
 
+- [fendouai/awesome-embodied-ai](https://github.com/fendouai/awesome-embodied-ai)
+
 - [jonyzhang2023/awesome-embodied-vla-va-vln](https://github.com/jonyzhang2023/awesome-embodied-vla-va-vln)
